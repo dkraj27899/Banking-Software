@@ -26,9 +26,15 @@ const envSchema = z.object({
   LOGIN_RATE_LIMIT_WINDOW_MS: z.coerce.number().int().default(900_000),
   LOGIN_RATE_LIMIT_MAX_ATTEMPTS: z.coerce.number().int().default(5),
 
-  MSG91_AUTH_KEY: z.string().optional(),
-  MSG91_TEMPLATE_ID: z.string().optional(),
   SMS_ENABLED: z.enum(['true', 'false']).default('false'),
+  MSG91_AUTH_KEY: z.string().optional(),
+  MSG91_SENDER_ID: z.string().optional(),
+  MSG91_FLOW_DEPOSIT: z.string().optional(),
+  MSG91_FLOW_WITHDRAWAL: z.string().optional(),
+  MSG91_FLOW_MEMBER_REGISTERED: z.string().optional(),
+  MSG91_FLOW_ACCOUNT_OPENED: z.string().optional(),
+  MSG91_FLOW_ACCOUNT_CLOSED: z.string().optional(),
+  MSG91_FLOW_TXN_AUTHORIZED: z.string().optional(),
 
   FIREBASE_PROJECT_ID: z.string().optional(),
 });
