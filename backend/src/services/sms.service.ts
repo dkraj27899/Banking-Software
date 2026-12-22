@@ -36,8 +36,7 @@ async function sendFlow(
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        flow_id: flowId,
-        sender: env.MSG91_SENDER_ID ?? 'BHGWCS',
+        template_id: flowId,
         short_url: '0',
         recipients: [
           {
